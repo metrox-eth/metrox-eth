@@ -1,6 +1,6 @@
 ### metr0x
-
-Robotics and embodied AI maker / agentic dev
+Open for robotics consulting. showrobotics.ai
+Builder of MOSS, a litter-picking rover.
 
 **Now**
 - Co-founder of Show Robotics, 9 robots (4 custom built), an AI gigabrain named Iris and 2 cats messing with the robots.
